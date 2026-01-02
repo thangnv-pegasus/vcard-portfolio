@@ -1,0 +1,31 @@
+export const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Richard Hanrick',
+  url: 'https://your-domain.com',
+  image: 'https://your-domain.com/images/my-avatar.png',
+  jobTitle: 'Web Developer',
+  description: 'Creative Director and UI/UX Designer specializing in web development and print media',
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Sacramento',
+    addressRegion: 'California',
+    addressCountry: 'USA',
+  },
+  email: 'richard@example.com',
+  telephone: '+1-213-352-2795',
+  sameAs: [
+    'https://facebook.com/yourprofile',
+    'https://twitter.com/yourprofile',
+    'https://instagram.com/yourprofile',
+  ],
+  knowsAbout: [
+    'Web Development',
+    'UI/UX Design',
+    'Mobile App Development',
+    'Photography',
+    'React',
+    'Next.js',
+    'TypeScript',
+  ],
+};

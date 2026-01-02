@@ -1,0 +1,17 @@
+{
+  "name": "vCard - Personal Portfolio",
+  "short_name": "vCard",
+  "description": "Professional web developer and UI/UX designer portfolio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e1e1f",
+  "theme_color": "#ffdb70",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/images/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
